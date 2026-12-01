@@ -43,8 +43,8 @@ layout {
     focus-ring {
         on
         width 2
-        active-color "#efc470"
-        inactive-color "#17130b"
+        active-color "#ffb6d2"
+        inactive-color "#191114"
         urgent-color "#9b0000"
     }
     tab-indicator {
@@ -64,7 +64,7 @@ animations {
 }
 
 cursor {
-    xcursor-theme "Bibata-Material-Ryoku"
+    xcursor-theme "Bibata-Material-Ryoku-ryoku-alt"
     xcursor-size 20
 }
 
@@ -92,7 +92,7 @@ recent-windows {
 }
 
 environment {
-    BROWSER "zen-beta --name zen-beta"
+    BROWSER "helium --ozone-platform=wayland"
     XCURSOR_THEME "Bibata-Material-Ryoku"
     XCURSOR_SIZE "20"
 }

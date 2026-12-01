@@ -59,7 +59,7 @@
       "wobblyWindows": false
     },
     "apps": {
-      "browser": "zen-beta --name zen-beta",
+      "browser": "helium --ozone-platform=wayland",
       "editor": "zeditor",
       "files": "nautilus"
     },

@@ -10,7 +10,7 @@
   "audio": {
     "boost": true
   },
-  "barStyle": "ricelin",
+  "barStyle": "kairos",
   "bars": {
     "bottom_bar": {
       "center_widgets": [],
