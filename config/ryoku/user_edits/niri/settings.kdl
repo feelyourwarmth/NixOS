@@ -71,7 +71,7 @@ animations {
 }
 
 cursor {
-    xcursor-theme "Bibata-Material-Ryoku-ryoku-alt"
+    xcursor-theme "Bibata-Material-Ryoku"
     xcursor-size 20
 }
 

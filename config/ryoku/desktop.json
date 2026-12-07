@@ -2,7 +2,7 @@
   "desktop": {
     "appOverrides": [],
     "appearance": {
-      "activeBorder": "#ccd07c",
+      "activeBorder": "#a0a0a0",
       "activeOpacity": 1,
       "animatedBorder": false,
       "animations": true,
@@ -20,7 +20,7 @@
       "blurVibrancyDarkness": 0,
       "blurXray": true,
       "borderAngleSpeed": 6,
-      "borderFollowsPalette": true,
+      "borderFollowsPalette": false,
       "borderPartOfWindow": true,
       "borderSize": 2,
       "dimAround": 0.4,
@@ -37,7 +37,7 @@
       "glowEnabled": false,
       "glowRange": 10,
       "hoverIconOnBorder": true,
-      "inactiveBorder": "#14140c",
+      "inactiveBorder": "#000000",
       "inactiveOpacity": 0.9,
       "layout": "scrolling",
       "noFocusFallback": false,

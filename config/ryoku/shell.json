@@ -11,7 +11,7 @@
     "boost": true,
     "volumeStep": 5
   },
-  "barStyle": "kairos",
+  "barStyle": "dynamic-island",
   "bars": {
     "bottom_bar": {
       "center_widgets": [],
@@ -143,7 +143,7 @@
     "cheatsheet": "ryoku",
     "clipboard": "ryoku",
     "lockscreen": "ryoku",
-    "notification": "ryoku",
+    "notification": "dynamic-island-banner",
     "osd": "ryoku",
     "overview": "ryoku",
     "polkit": "ryoku",
@@ -196,9 +196,9 @@
     "size": 44,
     "style": "islands"
   },
-  "fontFamily": "Inter Display",
+  "fontFamily": "Roboto Condensed",
   "fontScale": 1,
-  "fontSize": 11,
+  "fontSize": 14,
   "formatLocale": "en_US",
   "frameBars": {
     "menus": {
@@ -3154,7 +3154,7 @@
   "osdRadius": 0,
   "oxta": {
     "bar": {
-      "availableOnFullscreen": false,
+      "availableOnFullscreen": true,
       "barColor": [
         [
           "surface",
@@ -3171,13 +3171,13 @@
       "keepBarShadow": false,
       "launcherIcon": "",
       "launcherIconFullTint": true,
-      "launcherIconSize": 18,
+      "launcherIconSize": 22,
       "launcherIconTint": true,
       "pillStyle": "default",
       "pinnedOnStartup": true,
       "position": "top",
       "screenList": [],
-      "showPinButton": false,
+      "showPinButton": true,
       "use12hFormat": false
     },
     "dock": {
@@ -3213,7 +3213,7 @@
       "keepHidden": false,
       "noMediaDisplay": "userHost",
       "position": "top",
-      "theme": "island"
+      "theme": "default"
     },
     "overview": {
       "columns": 5,
@@ -3260,10 +3260,10 @@
       "animDuration": 300,
       "enableCorners": true,
       "font": "Roboto Condensed",
-      "fontSize": 12,
+      "fontSize": 14,
       "lightMode": false,
       "monoFont": "Iosevka Nerd Font Mono",
-      "monoFontSize": 12,
+      "monoFontSize": 14,
       "oledMode": false,
       "roundness": 16,
       "shadowBlur": 1,
@@ -3751,9 +3751,9 @@
     "workspaces": {
       "alwaysShowNumbers": false,
       "dynamic": false,
-      "showAppIcons": false,
+      "showAppIcons": true,
       "showNumbers": false,
-      "shown": 5
+      "shown": 10
     }
   },
   "phone": {
@@ -4021,7 +4021,7 @@
     },
     "volume": 88
   },
-  "subshell": "kairos",
+  "subshell": "dynamic-island",
   "terminalFontFamily": "Iosevka Nerd Font Mono",
   "theme": {
     "attributes": {
