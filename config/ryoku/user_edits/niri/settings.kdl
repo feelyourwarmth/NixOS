@@ -23,7 +23,7 @@ input {
 }
 
 layout {
-    gaps 6
+    gaps 4
     default-column-width { proportion 0.5; }
     center-focused-column "never"
     always-center-single-column
@@ -43,9 +43,16 @@ layout {
     focus-ring {
         on
         width 2
-        active-color "#ffb6d2"
-        inactive-color "#191114"
+        active-color "#a0a0a0"
+        inactive-color "#000000"
         urgent-color "#9b0000"
+    }
+    shadow {
+        on
+        softness 8
+        spread 0
+        offset x=0 y=5
+        color "#000000"
     }
     tab-indicator {
         width 4
@@ -101,7 +108,7 @@ spawn-sh-at-startup "easyeffects --hide-window --service-mode"
 spawn-sh-at-startup "gsr-ui"
 
 window-rule {
-    geometry-corner-radius 12
+    geometry-corner-radius 16
     clip-to-geometry true
 }
 
@@ -111,24 +118,24 @@ window-rule {
 }
 
 window-rule {
-    match title="^Welcome to Ryoku$"
+    match app-id="^ryoku-welcome$"
     open-floating true
     default-column-width { fixed 1180; }
     default-window-height { fixed 760; }
 }
 
 window-rule {
-    match title="^Ryoku Settings$"
+    match app-id="^ryoku-hub$"
     open-floating true
     default-column-width { fixed 1280; }
     default-window-height { fixed 800; }
 }
 
 window-rule {
-    match app-id="^dev\\.ryoku\\.rashin$"
+    match app-id="^ryostore$"
     open-floating true
-    default-column-width { fixed 1280; }
-    default-window-height { fixed 820; }
+    default-column-width { fixed 1180; }
+    default-window-height { fixed 760; }
 }
 
 window-rule {
@@ -140,9 +147,7 @@ window-rule {
 
 window-rule {
     match app-id="^dev\\.ryoku\\.ryoport$"
-    open-floating true
-    default-column-width { fixed 1180; }
-    default-window-height { fixed 760; }
+    open-maximized true
 }
 
 window-rule {

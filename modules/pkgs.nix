@@ -21,17 +21,12 @@
     codex
     bubblewrap
 
-    # TUI
-    yazi
-
     # GIT
     lazygit
     github-cli
 
     # APPS
     openrgb
-    chromium
-    brave-origin
     lact
     gpu-screen-recorder-ui
     easyeffects
@@ -57,7 +52,6 @@
     lua51Packages.luarocks
     vimPlugins.LazyVim
     lsp-plugins
-    mangohud
     uv
     unzip
     unrar
@@ -67,13 +61,11 @@
     python3
     coreutils
     inputs.niri-float-sticky.packages.${pkgs.stdenv.hostPlatform.system}.default
-    nvtopPackages.full
 
     # VM
     quickemu
     spice-gtk
     xorriso
-    qemu
     socat
     swtpm
     cdrtools
@@ -85,12 +77,6 @@
     cbonsai
     lavat
   ];
-
-  # OLLAMA (NVIDIA ONLY)
-  services.ollama = {
-    enable = true;
-    package = pkgs.ollama-cuda;
-  };
 
   # STEAM WITH SLSSTEAM
   programs.steam = {

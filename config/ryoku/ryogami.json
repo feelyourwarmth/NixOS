@@ -11,7 +11,7 @@
       "duelWidth": 641,
       "enabled": true,
       "gridLayout": "uniform",
-      "lastAppliedKey": "wallhaven-lywpjl",
+      "lastAppliedKey": "macbook-pro-m3-4k_bmZrZ22UmZqaraWkpJRoaWprrWdnaGk-2626065929",
       "startPosition": "applied"
     }
   },
@@ -48,7 +48,8 @@
     "livePreview": false
   },
   "theme": {
-    "policy": "wallpaper"
+    "policy": "fixed",
+    "staticTheme": "iris-material-black"
   },
   "transition": {
     "shader": "fadecolor"

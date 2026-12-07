@@ -61,7 +61,7 @@
     "flakes"
   ];
 
-  # Define a user account. Don't forget to set a password with ‘passwd’.
+  # Define a user account. 
   users.users."feel" = {
     isNormalUser = true;
     description = "feel";

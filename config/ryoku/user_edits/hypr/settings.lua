@@ -3,8 +3,8 @@
 -- after Ryoku's defaults and before your user.lua, which still wins.
 
 hl.config({
-  general = { gaps_in = 4, gaps_out = 6, layout = "scrolling", gaps_workspaces = 16 },
-  decoration = { rounding = 12, inactive_opacity = 0.9, dim_inactive = true, dim_strength = 0.07, blur = { passes = 2, xray = true, popups = true }, shadow = { enabled = false } },
+  general = { gaps_in = 2, gaps_out = 4, layout = "scrolling", gaps_workspaces = 16 },
+  decoration = { rounding = 16, inactive_opacity = 0.9, dim_inactive = true, dim_strength = 0.07, blur = { passes = 2, xray = true, popups = true }, shadow = { range = 8 } },
   input = { kb_layout = "us,br", kb_variant = "", kb_options = "grp:alt_shift_toggle", sensitivity = 0.1, accel_profile = "flat", repeat_rate = 20, repeat_delay = 250, touchpad = { tap_to_click = false, tap_and_drag = false, clickfinger_behavior = true, disable_while_typing = false } },
 })
 
@@ -30,7 +30,7 @@ hl.env("XCURSOR_SIZE", "20")
 hl.env("HYPRCURSOR_THEME", "Bibata-Material-Ryoku")
 hl.env("HYPRCURSOR_SIZE", "20")
 
-hl.env("BROWSER", "zen-beta --name zen-beta")
+hl.env("BROWSER", "helium --ozone-platform=wayland")
 
 hl.window_rule({ name = "ryoku-tame-maximize-on-open", match = { class = ".*" }, suppress_event = "maximize" })
 hl.window_rule({ name = "ryoku-user-1", match = { title = "Valen" }, tile = true })

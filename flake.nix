@@ -21,12 +21,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    zen-browser = {
-      url = "github:0xc000022070/zen-browser-flake";
-      inputs.nixpkgs.follows = "nixpkgs";
-      inputs.home-manager.follows = "home-manager";
-    };
-
     nixcord = {
       url = "github:4evy/nixcord";
     };
@@ -39,7 +33,7 @@
     niri-float-sticky.url = "github:probeldev/niri-float-sticky";
   };
 
-  outputs = { ryoku, valen, zen-browser, nixcord, sls-steam, niri-float-sticky, nixpkgs, home-manager, ... }@inputs: {
+  outputs = { ryoku, valen, nixcord, sls-steam, niri-float-sticky, nixpkgs, home-manager, ... }@inputs: {
     nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
 

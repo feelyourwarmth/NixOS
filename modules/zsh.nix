@@ -25,10 +25,6 @@
         ryoku-fastfetch() {
           clear
           command ryoku-fastfetch "$@"
-          printf '\e7'
-          printf '\e[11;30Hi larp nixos'
-          kitten icat --place 4x2@42x10 --transfer-mode=memory --stdin=no "$HOME/.config/fastfetch/emoji.gif"
-          printf '\e8'
         }
 
         if (( $+commands[ryoku-fastfetch] )); then
@@ -42,7 +38,6 @@
 
         update-flake() {
           sudo -v
-          sudo nix-channel --update
           sudo nix flake update --flake /etc/nixos && echo "Flake Updated!"
         }
 
@@ -50,7 +45,6 @@
           sudo -v
           ryoku status
           ryoku update
-          sudo nix-channel --update
           sudo nix flake update --flake /etc/nixos
           sudo nixos-rebuild switch --flake /etc/nixos#nixos && echo "Update Complete!"
         }

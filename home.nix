@@ -2,17 +2,7 @@
 
 {
   imports = [
-    inputs.zen-browser.homeModules.beta
   ];
-
-  programs.zen-browser = {
-    enable = true;
-    setAsDefaultBrowser = true;
-
-    profiles.default = {
-      sine.enable = true;
-    };
-  };
 
   # KITTY CONFIG
   home.file.".config/kitty/user.conf".source =
@@ -23,6 +13,8 @@
     ./config/fastfetch/config.jsonc;
   home.file.".config/fastfetch/user.txt".source =
     ./config/fastfetch/user.txt;
+  home.file.".config/fastfetch/inf.png".source =
+    ./config/fastfetch/inf.png;
   home.file.".config/fastfetch/emoji.gif".source =
     ./config/fastfetch/emoji.gif;
 

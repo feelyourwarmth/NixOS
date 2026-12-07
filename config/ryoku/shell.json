@@ -8,7 +8,8 @@
     }
   },
   "audio": {
-    "boost": true
+    "boost": true,
+    "volumeStep": 5
   },
   "barStyle": "kairos",
   "bars": {
@@ -139,9 +140,17 @@
   "deckFrost": 0.43,
   "deckFrostEnabled": false,
   "designs": {
+    "cheatsheet": "ryoku",
+    "clipboard": "ryoku",
+    "lockscreen": "ryoku",
     "notification": "ryoku",
-    "osd": "ito",
-    "sidebar": "ryoku"
+    "osd": "ryoku",
+    "overview": "ryoku",
+    "polkit": "ryoku",
+    "powerMenu": "ryoku",
+    "recording": "ryoku",
+    "sidebar": "ryoku",
+    "wallpaperPicker": "ryoku"
   },
   "displays": {
     "bar": {
@@ -156,7 +165,7 @@
   },
   "dock": {
     "autohide": false,
-    "design": "none",
+    "design": "ryoku",
     "edge": "auto",
     "enabled": false,
     "frost": true,
@@ -187,8 +196,9 @@
     "size": 44,
     "style": "islands"
   },
-  "fontFamily": "Inter",
+  "fontFamily": "Inter Display",
   "fontScale": 1,
+  "fontSize": 11,
   "formatLocale": "en_US",
   "frameBars": {
     "menus": {
@@ -285,13 +295,16 @@
     "snapGrid": 24,
     "snapReach": 9,
     "spring": 3.2,
+    "voiceAlign": "left",
     "voiceAvatarSize": 52,
     "voiceAvatars": 8,
     "voiceBgOpacity": 0.72,
     "voiceControls": true,
     "voiceDim": true,
     "voiceDimOpacity": 0.5,
-    "voiceNames": true
+    "voiceNameChars": 12,
+    "voiceNames": true,
+    "voiceVertical": false
   },
   "general": {
     "clock_format_24_h": true,
@@ -3085,6 +3098,7 @@
     "workspaceStyle": "numbers"
   },
   "notifications": {
+    "critical_bypass_dnd": true,
     "notification_position": "Right",
     "popup_window_margins": 0,
     "show_images": false
@@ -3138,6 +3152,610 @@
   },
   "osdOpacity": 1,
   "osdRadius": 0,
+  "oxta": {
+    "bar": {
+      "availableOnFullscreen": false,
+      "barColor": [
+        [
+          "surface",
+          0
+        ]
+      ],
+      "containBar": false,
+      "enableFirefoxPlayer": false,
+      "frameEnabled": false,
+      "frameThickness": 8,
+      "hoverRegionHeight": 8,
+      "hoverToReveal": true,
+      "keepBarBorder": false,
+      "keepBarShadow": false,
+      "launcherIcon": "",
+      "launcherIconFullTint": true,
+      "launcherIconSize": 18,
+      "launcherIconTint": true,
+      "pillStyle": "default",
+      "pinnedOnStartup": true,
+      "position": "top",
+      "screenList": [],
+      "showPinButton": false,
+      "use12hFormat": false
+    },
+    "dock": {
+      "availableOnFullscreen": true,
+      "enabled": false,
+      "height": 48,
+      "hoverRegionHeight": 2,
+      "hoverToReveal": true,
+      "iconSize": 24,
+      "ignoredAppRegexes": [
+        "quickshell.*",
+        "xdg-desktop-portal.*"
+      ],
+      "keepHidden": false,
+      "margin": 4,
+      "pinnedOnStartup": false,
+      "position": "bottom",
+      "screenList": [],
+      "showOverviewButton": true,
+      "showPinButton": true,
+      "showRunningIndicators": true,
+      "spacing": 4,
+      "theme": "default"
+    },
+    "lockscreen": {
+      "position": "bottom"
+    },
+    "notch": {
+      "customText": "Ambxst",
+      "disableHoverExpansion": true,
+      "hoverRegionHeight": 2,
+      "hoverToReveal": true,
+      "keepHidden": false,
+      "noMediaDisplay": "userHost",
+      "position": "top",
+      "theme": "island"
+    },
+    "overview": {
+      "columns": 5,
+      "rows": 2,
+      "scale": 0.15,
+      "workspaceSpacing": 8
+    },
+    "performance": {
+      "blurTransition": true,
+      "dashboardMaxPersistentTabs": 2,
+      "dashboardPersistTabs": false,
+      "rotateCoverArt": true,
+      "wavyLine": true,
+      "windowPreview": true
+    },
+    "system": {
+      "disks": [
+        "/"
+      ],
+      "idle": {
+        "listeners": [
+          {
+            "onResume": "ambxst brightness -r",
+            "onTimeout": "ambxst brightness 10 -s",
+            "timeout": 150
+          },
+          {
+            "onTimeout": "loginctl lock-session",
+            "timeout": 300
+          },
+          {
+            "onResume": "ambxst screen on",
+            "onTimeout": "ambxst screen off",
+            "timeout": 330
+          },
+          {
+            "onTimeout": "ambxst suspend",
+            "timeout": 1800
+          }
+        ]
+      }
+    },
+    "theme": {
+      "animDuration": 300,
+      "enableCorners": true,
+      "font": "Roboto Condensed",
+      "fontSize": 12,
+      "lightMode": false,
+      "monoFont": "Iosevka Nerd Font Mono",
+      "monoFontSize": 12,
+      "oledMode": false,
+      "roundness": 16,
+      "shadowBlur": 1,
+      "shadowColor": "shadow",
+      "shadowOpacity": 0.5,
+      "shadowXOffset": 0,
+      "shadowYOffset": 0,
+      "srBarBg": {
+        "border": [
+          "surfaceBright",
+          0
+        ],
+        "gradient": [
+          [
+            "surfaceDim",
+            0
+          ]
+        ],
+        "gradientAngle": 0,
+        "gradientCenterX": 0.5,
+        "gradientCenterY": 0.5,
+        "gradientType": "linear",
+        "halftoneBackgroundColor": "surfaceDim",
+        "halftoneDotColor": "surface",
+        "halftoneDotMax": 2,
+        "halftoneDotMin": 0,
+        "halftoneEnd": 1,
+        "halftoneStart": 0,
+        "itemColor": "overBackground",
+        "label": "Bar BG",
+        "opacity": 0
+      },
+      "srBg": {
+        "border": [
+          "surfaceBright",
+          0
+        ],
+        "gradient": [
+          [
+            "background",
+            0
+          ]
+        ],
+        "gradientAngle": 0,
+        "gradientCenterX": 0.5,
+        "gradientCenterY": 0,
+        "gradientType": "linear",
+        "halftoneBackgroundColor": "background",
+        "halftoneDotColor": "surface",
+        "halftoneDotMax": 2,
+        "halftoneDotMin": 0,
+        "halftoneEnd": 1,
+        "halftoneStart": 0,
+        "itemColor": "overBackground",
+        "label": "Background",
+        "opacity": 1
+      },
+      "srCommon": {
+        "border": [
+          "surfaceBright",
+          0
+        ],
+        "gradient": [
+          [
+            "surface",
+            0
+          ]
+        ],
+        "gradientAngle": 0,
+        "gradientCenterX": 0.5,
+        "gradientCenterY": 0.5,
+        "gradientType": "linear",
+        "halftoneBackgroundColor": "surface",
+        "halftoneDotColor": "background",
+        "halftoneDotMax": 2,
+        "halftoneDotMin": 0,
+        "halftoneEnd": 1,
+        "halftoneStart": 0,
+        "itemColor": "overBackground",
+        "label": "Common",
+        "opacity": 1
+      },
+      "srError": {
+        "border": [
+          "error",
+          0
+        ],
+        "gradient": [
+          [
+            "error",
+            0
+          ]
+        ],
+        "gradientAngle": 0,
+        "gradientCenterX": 0.5,
+        "gradientCenterY": 0.5,
+        "gradientType": "linear",
+        "halftoneBackgroundColor": "error",
+        "halftoneDotColor": "overErrorContainer",
+        "halftoneDotMax": 2,
+        "halftoneDotMin": 0,
+        "halftoneEnd": 1,
+        "halftoneStart": 0,
+        "itemColor": "overError",
+        "label": "Error",
+        "opacity": 1
+      },
+      "srErrorFocus": {
+        "border": [
+          "overBackground",
+          0
+        ],
+        "gradient": [
+          [
+            "overBackground",
+            0
+          ]
+        ],
+        "gradientAngle": 0,
+        "gradientCenterX": 0.5,
+        "gradientCenterY": 0.5,
+        "gradientType": "linear",
+        "halftoneBackgroundColor": "overErrorContainer",
+        "halftoneDotColor": "error",
+        "halftoneDotMax": 2,
+        "halftoneDotMin": 0,
+        "halftoneEnd": 1,
+        "halftoneStart": 0,
+        "itemColor": "overError",
+        "label": "Error Focus",
+        "opacity": 1
+      },
+      "srFocus": {
+        "border": [
+          "surfaceBright",
+          0
+        ],
+        "gradient": [
+          [
+            "surfaceBright",
+            0
+          ]
+        ],
+        "gradientAngle": 0,
+        "gradientCenterX": 0.5,
+        "gradientCenterY": 0.5,
+        "gradientType": "linear",
+        "halftoneBackgroundColor": "surfaceBright",
+        "halftoneDotColor": "surfaceVariant",
+        "halftoneDotMax": 2,
+        "halftoneDotMin": 0,
+        "halftoneEnd": 1,
+        "halftoneStart": 0,
+        "itemColor": "overBackground",
+        "label": "Focus",
+        "opacity": 1
+      },
+      "srInternalBg": {
+        "border": [
+          "surfaceBright",
+          0
+        ],
+        "gradient": [
+          [
+            "background",
+            0
+          ]
+        ],
+        "gradientAngle": 0,
+        "gradientCenterX": 0.5,
+        "gradientCenterY": 0.5,
+        "gradientType": "linear",
+        "halftoneBackgroundColor": "background",
+        "halftoneDotColor": "surface",
+        "halftoneDotMax": 2,
+        "halftoneDotMin": 0,
+        "halftoneEnd": 1,
+        "halftoneStart": 0,
+        "itemColor": "overBackground",
+        "label": "Internal BG",
+        "opacity": 1
+      },
+      "srOverError": {
+        "border": [
+          "overError",
+          0
+        ],
+        "gradient": [
+          [
+            "overError",
+            0
+          ]
+        ],
+        "gradientAngle": 0,
+        "gradientCenterX": 0.5,
+        "gradientCenterY": 0.5,
+        "gradientType": "linear",
+        "halftoneBackgroundColor": "overError",
+        "halftoneDotColor": "errorContainer",
+        "halftoneDotMax": 2,
+        "halftoneDotMin": 0,
+        "halftoneEnd": 1,
+        "halftoneStart": 0,
+        "itemColor": "error",
+        "label": "Over Error",
+        "opacity": 1
+      },
+      "srOverPrimary": {
+        "border": [
+          "overPrimary",
+          0
+        ],
+        "gradient": [
+          [
+            "overPrimary",
+            0
+          ]
+        ],
+        "gradientAngle": 0,
+        "gradientCenterX": 0.5,
+        "gradientCenterY": 0.5,
+        "gradientType": "linear",
+        "halftoneBackgroundColor": "overPrimary",
+        "halftoneDotColor": "primaryContainer",
+        "halftoneDotMax": 2,
+        "halftoneDotMin": 0,
+        "halftoneEnd": 1,
+        "halftoneStart": 0,
+        "itemColor": "primary",
+        "label": "Over Primary",
+        "opacity": 1
+      },
+      "srOverSecondary": {
+        "border": [
+          "overSecondary",
+          0
+        ],
+        "gradient": [
+          [
+            "overSecondary",
+            0
+          ]
+        ],
+        "gradientAngle": 0,
+        "gradientCenterX": 0.5,
+        "gradientCenterY": 0.5,
+        "gradientType": "linear",
+        "halftoneBackgroundColor": "overSecondary",
+        "halftoneDotColor": "secondaryContainer",
+        "halftoneDotMax": 2,
+        "halftoneDotMin": 0,
+        "halftoneEnd": 1,
+        "halftoneStart": 0,
+        "itemColor": "secondary",
+        "label": "Over Secondary",
+        "opacity": 1
+      },
+      "srOverTertiary": {
+        "border": [
+          "overTertiary",
+          0
+        ],
+        "gradient": [
+          [
+            "overTertiary",
+            0
+          ]
+        ],
+        "gradientAngle": 0,
+        "gradientCenterX": 0.5,
+        "gradientCenterY": 0.5,
+        "gradientType": "linear",
+        "halftoneBackgroundColor": "overTertiary",
+        "halftoneDotColor": "tertiaryContainer",
+        "halftoneDotMax": 2,
+        "halftoneDotMin": 0,
+        "halftoneEnd": 1,
+        "halftoneStart": 0,
+        "itemColor": "tertiary",
+        "label": "Over Tertiary",
+        "opacity": 1
+      },
+      "srPane": {
+        "border": [
+          "surfaceBright",
+          0
+        ],
+        "gradient": [
+          [
+            "surface",
+            0
+          ]
+        ],
+        "gradientAngle": 0,
+        "gradientCenterX": 0.5,
+        "gradientCenterY": 0.5,
+        "gradientType": "linear",
+        "halftoneBackgroundColor": "surface",
+        "halftoneDotColor": "surfaceBright",
+        "halftoneDotMax": 2,
+        "halftoneDotMin": 0,
+        "halftoneEnd": 1,
+        "halftoneStart": 0,
+        "itemColor": "overBackground",
+        "label": "Pane",
+        "opacity": 1
+      },
+      "srPopup": {
+        "border": [
+          "surfaceBright",
+          2
+        ],
+        "gradient": [
+          [
+            "background",
+            0
+          ]
+        ],
+        "gradientAngle": 0,
+        "gradientCenterX": 0.5,
+        "gradientCenterY": 0.5,
+        "gradientType": "linear",
+        "halftoneBackgroundColor": "background",
+        "halftoneDotColor": "surface",
+        "halftoneDotMax": 2,
+        "halftoneDotMin": 0,
+        "halftoneEnd": 1,
+        "halftoneStart": 0,
+        "itemColor": "overBackground",
+        "label": "Popup",
+        "opacity": 1
+      },
+      "srPrimary": {
+        "border": [
+          "primary",
+          0
+        ],
+        "gradient": [
+          [
+            "primary",
+            0
+          ]
+        ],
+        "gradientAngle": 0,
+        "gradientCenterX": 0.5,
+        "gradientCenterY": 0.5,
+        "gradientType": "linear",
+        "halftoneBackgroundColor": "primary",
+        "halftoneDotColor": "overPrimaryContainer",
+        "halftoneDotMax": 2,
+        "halftoneDotMin": 0,
+        "halftoneEnd": 1,
+        "halftoneStart": 0,
+        "itemColor": "overPrimary",
+        "label": "Primary",
+        "opacity": 1
+      },
+      "srPrimaryFocus": {
+        "border": [
+          "overBackground",
+          0
+        ],
+        "gradient": [
+          [
+            "overPrimaryContainer",
+            0
+          ]
+        ],
+        "gradientAngle": 0,
+        "gradientCenterX": 0.5,
+        "gradientCenterY": 0.5,
+        "gradientType": "linear",
+        "halftoneBackgroundColor": "overPrimaryContainer",
+        "halftoneDotColor": "primary",
+        "halftoneDotMax": 2,
+        "halftoneDotMin": 0,
+        "halftoneEnd": 1,
+        "halftoneStart": 0,
+        "itemColor": "overPrimary",
+        "label": "Primary Focus",
+        "opacity": 1
+      },
+      "srSecondary": {
+        "border": [
+          "secondary",
+          0
+        ],
+        "gradient": [
+          [
+            "secondary",
+            0
+          ]
+        ],
+        "gradientAngle": 0,
+        "gradientCenterX": 0.5,
+        "gradientCenterY": 0.5,
+        "gradientType": "linear",
+        "halftoneBackgroundColor": "secondary",
+        "halftoneDotColor": "overSecondaryContainer",
+        "halftoneDotMax": 2,
+        "halftoneDotMin": 0,
+        "halftoneEnd": 1,
+        "halftoneStart": 0,
+        "itemColor": "overSecondary",
+        "label": "Secondary",
+        "opacity": 1
+      },
+      "srSecondaryFocus": {
+        "border": [
+          "overBackground",
+          0
+        ],
+        "gradient": [
+          [
+            "overSecondaryContainer",
+            0
+          ]
+        ],
+        "gradientAngle": 0,
+        "gradientCenterX": 0.5,
+        "gradientCenterY": 0.5,
+        "gradientType": "linear",
+        "halftoneBackgroundColor": "overSecondaryContainer",
+        "halftoneDotColor": "secondary",
+        "halftoneDotMax": 2,
+        "halftoneDotMin": 0,
+        "halftoneEnd": 1,
+        "halftoneStart": 0,
+        "itemColor": "overSecondary",
+        "label": "Secondary Focus",
+        "opacity": 1
+      },
+      "srTertiary": {
+        "border": [
+          "tertiary",
+          0
+        ],
+        "gradient": [
+          [
+            "tertiary",
+            0
+          ]
+        ],
+        "gradientAngle": 0,
+        "gradientCenterX": 0.5,
+        "gradientCenterY": 0.5,
+        "gradientType": "linear",
+        "halftoneBackgroundColor": "tertiary",
+        "halftoneDotColor": "overTertiaryContainer",
+        "halftoneDotMax": 2,
+        "halftoneDotMin": 0,
+        "halftoneEnd": 1,
+        "halftoneStart": 0,
+        "itemColor": "overTertiary",
+        "label": "Tertiary",
+        "opacity": 1
+      },
+      "srTertiaryFocus": {
+        "border": [
+          "overBackground",
+          0
+        ],
+        "gradient": [
+          [
+            "overTertiaryContainer",
+            0
+          ]
+        ],
+        "gradientAngle": 0,
+        "gradientCenterX": 0.5,
+        "gradientCenterY": 0.5,
+        "gradientType": "linear",
+        "halftoneBackgroundColor": "overTertiaryContainer",
+        "halftoneDotColor": "tertiary",
+        "halftoneDotMax": 2,
+        "halftoneDotMin": 0,
+        "halftoneEnd": 1,
+        "halftoneStart": 0,
+        "itemColor": "overTertiary",
+        "label": "Tertiary Focus",
+        "opacity": 1
+      },
+      "tintIcons": false
+    },
+    "workspaces": {
+      "alwaysShowNumbers": false,
+      "dynamic": false,
+      "showAppIcons": false,
+      "showNumbers": false,
+      "shown": 5
+    }
+  },
   "phone": {
     "alarm": {
       "clockApps": [],
@@ -3403,6 +4021,8 @@
     },
     "volume": 88
   },
+  "subshell": "kairos",
+  "terminalFontFamily": "Iosevka Nerd Font Mono",
   "theme": {
     "attributes": {
       "font": {
@@ -3417,7 +4037,7 @@
       },
       "window_opacity": 1
     },
-    "colours": "ryoku",
+    "colours": "wallpaper",
     "contrast": "standard",
     "design": "material",
     "effects": {
@@ -3428,8 +4048,45 @@
       "reduce": false,
       "scale": 1
     },
-    "theme": "Wallpaper",
+    "subshellDesign": "system",
+    "theme": "iris-material-black",
     "tint": "low"
+  },
+  "themePalette": {
+    "background": "#000000",
+    "error": "#cf6679",
+    "errorContainer": "#2a2a2a",
+    "inverseOnSurface": "#000000",
+    "inverseSurface": "#e0e0e0",
+    "onBackground": "#e0e0e0",
+    "onError": "#000000",
+    "onErrorContainer": "#cf6679",
+    "onPrimary": "#000000",
+    "onPrimaryContainer": "#a0a0a0",
+    "onSecondary": "#000000",
+    "onSecondaryContainer": "#8a8a8a",
+    "onSurface": "#e0e0e0",
+    "onSurfaceVariant": "#b0b0b0",
+    "onTertiary": "#000000",
+    "onTertiaryContainer": "#909090",
+    "outline": "#5a5a5a",
+    "outlineVariant": "#2d2d2d",
+    "primary": "#a0a0a0",
+    "primaryContainer": "#2a2a2a",
+    "scrim": "#000000",
+    "secondary": "#8a8a8a",
+    "secondaryContainer": "#2a2a2a",
+    "shadow": "#000000",
+    "surface": "#000000",
+    "surfaceContainer": "#2a2a2a",
+    "surfaceContainerHigh": "#3b3b3b",
+    "surfaceContainerHighest": "#474747",
+    "surfaceContainerLow": "#151515",
+    "surfaceContainerLowest": "#000000",
+    "surfaceTint": "#a0a0a0",
+    "surfaceVariant": "#2a2a2a",
+    "tertiary": "#909090",
+    "tertiaryContainer": "#2a2a2a"
   },
   "urgentUpdates": {
     "enabled": true
