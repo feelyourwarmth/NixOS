@@ -2,7 +2,7 @@
   "desktop": {
     "appOverrides": [],
     "appearance": {
-      "activeBorder": "#a0a0a0",
+      "activeBorder": "#d0c8d0",
       "activeOpacity": 1,
       "animatedBorder": false,
       "animations": true,
@@ -20,7 +20,7 @@
       "blurVibrancyDarkness": 0,
       "blurXray": true,
       "borderAngleSpeed": 6,
-      "borderFollowsPalette": false,
+      "borderFollowsPalette": true,
       "borderPartOfWindow": true,
       "borderSize": 2,
       "dimAround": 0.4,
@@ -37,7 +37,7 @@
       "glowEnabled": false,
       "glowRange": 10,
       "hoverIconOnBorder": true,
-      "inactiveBorder": "#000000",
+      "inactiveBorder": "#141314",
       "inactiveOpacity": 0.9,
       "layout": "scrolling",
       "noFocusFallback": false,
@@ -122,6 +122,12 @@
         "keys": "SUPER + M",
         "release": false,
         "value": "valen"
+      },
+      {
+        "action": "exec",
+        "keys": "SUPER + SHIFT + P",
+        "release": false,
+        "value": "ryoku-shell power"
       }
     ],
     "windowRules": [

@@ -1,0 +1,29 @@
+{
+    "barLayout": "fit",
+    "barStyle": "pills",
+    "darkPaper": false,
+    "deckDepth": "balanced",
+    "fitAlignment": "center",
+    "hiddenModules": [
+    ],
+    "moduleOrder": [
+        "arcane",
+        "workspaces",
+        "media",
+        "clock",
+        "weather",
+        "network",
+        "audio",
+        "notifications",
+        "battery",
+        "wallpapers",
+        "settings"
+    ],
+    "modulePositions": {
+    },
+    "motion": true,
+    "previousChimes": {
+    },
+    "showMedia": true,
+    "showWeather": true
+}

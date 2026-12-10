@@ -1,7 +1,7 @@
 {
     "barLayout": "fit",
     "barStyle": "pills",
-    "darkPaper": false,
+    "darkPaper": true,
     "deckDepth": "balanced",
     "fitAlignment": "center",
     "hiddenModules": [

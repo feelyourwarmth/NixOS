@@ -18,9 +18,12 @@
     };
 
     script = ''
-      mkdir -p /etc/nixos/config/ryoku
-      chown feel:users /etc/nixos/config/ryoku
-      chmod 0755 /etc/nixos/config/ryoku
+      set -eu
+      backup=/etc/nixos/config/ryoku
+      install -d -m 0755 -o feel -g users "$backup"
+      find "$backup" -xdev -path "$backup/ryoku" -prune -o \
+        \( -type d -o -type f \) -exec chown -h feel:users -- {} + \
+        -exec chmod u+rwX -- {} +
     '';
   };
 
@@ -105,13 +108,13 @@ systemd.user.services.sync-ryoku = {
 
       # If the local Ryoku config does not exist or is empty,
       # restore it from the NixOS repository.
-      if [ ! -d "$LOCAL" ] || [ -z "$(find "$LOCAL" -mindepth 1 -print -quit)" ]; then
+      if [ ! -d "$LOCAL" ] || [ -z "$(find "$LOCAL" -mindepth 1 -maxdepth 1 ! -name ryoku -print -quit)" ]; then
         echo "Local Ryoku config is missing or empty."
         echo "Restoring from NixOS..."
 
         mkdir -p "$LOCAL"
 
-        ${pkgs.rsync}/bin/rsync -a \
+        ${pkgs.rsync}/bin/rsync -a --exclude='/ryoku/' \
           "$BACKUP/" \
           "$LOCAL/"
 
@@ -122,7 +125,7 @@ systemd.user.services.sync-ryoku = {
       # Never delete anything from the NixOS repository.
       echo "Syncing local Ryoku config to NixOS..."
 
-      ${pkgs.rsync}/bin/rsync -a \
+      ${pkgs.rsync}/bin/rsync -a --chmod=u+rwX --exclude='/ryoku/' \
         "$LOCAL/" \
         "$BACKUP/"
 

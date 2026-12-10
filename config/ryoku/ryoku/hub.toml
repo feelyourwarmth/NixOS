@@ -1,0 +1,6 @@
+[ui]
+  section = "subshells"
+  update_interval = "daily"
+  update_system = "off"
+  wm_switch = ""
+  update_notifications = "ryoku"

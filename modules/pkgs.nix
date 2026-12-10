@@ -34,6 +34,7 @@
     nwg-look
     telegram-desktop
     pavucontrol
+    shiru
 
     # PACKAGES
     nil

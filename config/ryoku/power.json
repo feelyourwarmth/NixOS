@@ -10,9 +10,9 @@
     },
     "ac": {
       "dimSec": 600,
-      "screenOffSec": 900,
+      "screenOffSec": 3600,
       "suspendSec": 0,
-      "lockSec": 1800
+      "lockSec": 900
     },
     "onDesktops": true
   }

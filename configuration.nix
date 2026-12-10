@@ -32,6 +32,10 @@
   # Enable networking
   networking.networkmanager.enable = true;
 
+  # Enable firewall
+  networking.firewall.enable = true;
+  networking.nftables.enable = true;
+
   # Set your time zone.
   time.timeZone = "America/Sao_Paulo";
 

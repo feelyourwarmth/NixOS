@@ -17,12 +17,14 @@
 
   systemd.services.nixos-delete-old-generations = {
     description = "Keep only the 5 newest NixOS generations";
+    path = [ config.nix.package pkgs.gawk ];
 
     serviceConfig = {
       Type = "oneshot";
     };
 
     script = ''
+      set -euo pipefail
       generations=$(nix-env -p /nix/var/nix/profiles/system --list-generations | awk '{print $1}' | sort -n)
       count=$(echo "$generations" | wc -l)
 

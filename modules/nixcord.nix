@@ -10,6 +10,11 @@
       equicord.enable = true;
       krisp.enable = true;
       openASAR.enable = false;
+
+      phoenix = {
+        enable = true;
+        sunbird.enable = true;
+      };
     };
   };
 

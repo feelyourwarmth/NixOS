@@ -11,7 +11,7 @@
     "boost": true,
     "volumeStep": 5
   },
-  "barStyle": "dynamic-island",
+  "barStyle": "kairos",
   "bars": {
     "bottom_bar": {
       "center_widgets": [],
@@ -143,7 +143,7 @@
     "cheatsheet": "ryoku",
     "clipboard": "ryoku",
     "lockscreen": "ryoku",
-    "notification": "dynamic-island-banner",
+    "notification": "ryoku",
     "osd": "ryoku",
     "overview": "ryoku",
     "polkit": "ryoku",
@@ -198,7 +198,7 @@
   },
   "fontFamily": "Roboto Condensed",
   "fontScale": 1,
-  "fontSize": 14,
+  "fontSize": 12,
   "formatLocale": "en_US",
   "frameBars": {
     "menus": {
@@ -3171,7 +3171,7 @@
       "keepBarShadow": false,
       "launcherIcon": "",
       "launcherIconFullTint": true,
-      "launcherIconSize": 22,
+      "launcherIconSize": 18,
       "launcherIconTint": true,
       "pillStyle": "default",
       "pinnedOnStartup": true,
@@ -3182,7 +3182,7 @@
     },
     "dock": {
       "availableOnFullscreen": true,
-      "enabled": false,
+      "enabled": true,
       "height": 48,
       "hoverRegionHeight": 2,
       "hoverToReveal": true,
@@ -4021,7 +4021,7 @@
     },
     "volume": 88
   },
-  "subshell": "dynamic-island",
+  "subshell": "kairos",
   "terminalFontFamily": "Iosevka Nerd Font Mono",
   "theme": {
     "attributes": {
@@ -4049,44 +4049,8 @@
       "scale": 1
     },
     "subshellDesign": "system",
-    "theme": "iris-material-black",
+    "theme": "Wallpaper",
     "tint": "low"
-  },
-  "themePalette": {
-    "background": "#000000",
-    "error": "#cf6679",
-    "errorContainer": "#2a2a2a",
-    "inverseOnSurface": "#000000",
-    "inverseSurface": "#e0e0e0",
-    "onBackground": "#e0e0e0",
-    "onError": "#000000",
-    "onErrorContainer": "#cf6679",
-    "onPrimary": "#000000",
-    "onPrimaryContainer": "#a0a0a0",
-    "onSecondary": "#000000",
-    "onSecondaryContainer": "#8a8a8a",
-    "onSurface": "#e0e0e0",
-    "onSurfaceVariant": "#b0b0b0",
-    "onTertiary": "#000000",
-    "onTertiaryContainer": "#909090",
-    "outline": "#5a5a5a",
-    "outlineVariant": "#2d2d2d",
-    "primary": "#a0a0a0",
-    "primaryContainer": "#2a2a2a",
-    "scrim": "#000000",
-    "secondary": "#8a8a8a",
-    "secondaryContainer": "#2a2a2a",
-    "shadow": "#000000",
-    "surface": "#000000",
-    "surfaceContainer": "#2a2a2a",
-    "surfaceContainerHigh": "#3b3b3b",
-    "surfaceContainerHighest": "#474747",
-    "surfaceContainerLow": "#151515",
-    "surfaceContainerLowest": "#000000",
-    "surfaceTint": "#a0a0a0",
-    "surfaceVariant": "#2a2a2a",
-    "tertiary": "#909090",
-    "tertiaryContainer": "#2a2a2a"
   },
   "urgentUpdates": {
     "enabled": true

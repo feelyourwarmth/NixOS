@@ -41,14 +41,6 @@
           sudo nix flake update --flake /etc/nixos && echo "Flake Updated!"
         }
 
-        update() {
-          sudo -v
-          ryoku status
-          ryoku update
-          sudo nix flake update --flake /etc/nixos
-          sudo nixos-rebuild switch --flake /etc/nixos#nixos && echo "Update Complete!"
-        }
-
         clean() {
           sudo -v
           sudo rm -rf /var/lib/systemd/coredump/*

@@ -1,0 +1,61 @@
+{
+  "components": {
+    "wallpaperSelector": {
+      "displayMode": "duel",
+      "duelCorners": 36,
+      "duelFalloff": 40,
+      "duelHeight": 605,
+      "duelNavigationMs": 214,
+      "duelShadows": false,
+      "duelSkew": 2,
+      "duelWidth": 641,
+      "enabled": true,
+      "gridLayout": "uniform",
+      "lastAppliedKey": "macbook-pro-m3-4k_bmZrZ22UmZqaraWkpJRoaWprrWdnaGk-2626065929",
+      "startPosition": "applied"
+    }
+  },
+  "display": {
+    "fillModes": {
+      "DP-1": "fill"
+    }
+  },
+  "filterBar": {
+    "defaultFolder": "",
+    "last": {
+      "color": -1,
+      "sort": "date",
+      "type": ""
+    },
+    "sticky": true
+  },
+  "general": {
+    "notifyOnWallpaperChange": false,
+    "selectorBackdropOpacity": 13,
+    "uiScale": 0.8
+  },
+  "integrations": [],
+  "overviewBackdrop": {
+    "blur": 40,
+    "blurEnabled": true,
+    "dim": 20
+  },
+  "performance": {
+    "imageOptimizePreset": "quality",
+    "imageOptimizeResolution": "4k"
+  },
+  "selector": {
+    "livePreview": false
+  },
+  "theme": {
+    "policy": "fixed",
+    "staticTheme": "iris-material-black"
+  },
+  "transition": {
+    "shader": "fadecolor"
+  },
+  "wallhaven": {
+    "apiKey": "oJgcZenpLsTseT8NS7hn2SpcgH7vRT9F"
+  },
+  "wallpaperMute": true
+}

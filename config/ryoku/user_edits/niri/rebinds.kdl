@@ -1,5 +1,6 @@
 binds {
     Super+M { spawn-sh "valen"; }
+    Super+Shift+P { spawn-sh "ryoku-shell power"; }
     Super+W repeat=false { spawn-sh "jq -e '.activeOwns | index(\"windowClose\")' \"${XDG_STATE_HOME:-$HOME/.local/state}/ryoku/store/shells.json\" >/dev/null 2>&1 && ryoku-shell ipc call closeConfirm trigger || niri msg action close-window"; }
     Super+Shift+F { fullscreen-window; }
     Super+Ctrl+1 { move-window-to-workspace 1; }
