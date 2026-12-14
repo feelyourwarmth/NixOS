@@ -6,7 +6,7 @@
     #};
     
     ryoku = {
-      url = "github:Ryoku-dev/Ryoku-on-NixOS/feature/hyperion-v2-nixos";
+      url = "github:Ryoku-dev/Ryoku-on-NixOS/unstable-dev";
     };
 
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";

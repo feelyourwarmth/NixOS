@@ -11,7 +11,7 @@
     "boost": true,
     "volumeStep": 5
   },
-  "barStyle": "kairos",
+  "barStyle": "qsbar",
   "bars": {
     "bottom_bar": {
       "center_widgets": [],
@@ -142,7 +142,7 @@
   "designs": {
     "cheatsheet": "ryoku",
     "clipboard": "ryoku",
-    "lockscreen": "ryoku",
+    "lockscreen": "minflair-lockscreen",
     "notification": "ryoku",
     "osd": "ryoku",
     "overview": "ryoku",
@@ -3889,7 +3889,7 @@
     "barAnim": 0,
     "barAutoHide": false,
     "barBorderEnabled": false,
-    "barColor": "foreground",
+    "barColor": "accent",
     "barCornerRadius": 10,
     "barFrostEnabled": true,
     "barGapBottom": 0,
@@ -3899,7 +3899,7 @@
     "barPosition": "top",
     "barScale": 1,
     "barSeps": [],
-    "barShadowEnabled": false,
+    "barShadowEnabled": true,
     "barShellStyle": "fit",
     "barTemperatureSource": "cpu",
     "iconOnlyGids": [
@@ -3970,6 +3970,7 @@
       "volume": false,
       "weather": true
     },
+    "workspaceIcons": "terminal,language,sticky_note_2,forum,music_note",
     "workspaceMode": "5",
     "workspaceStyle": "numbers"
   },
