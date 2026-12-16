@@ -2,15 +2,17 @@
     "grimoirePins": [
     ],
     "grimoireRecent": [
-        "com.discord.libdiscord",
-        "valen",
-        "ryomanager",
-        "chrome-mhjpomocnjdkdgnfpnpgknjpecdjigic-Default",
-        "shiru",
-        "steam",
+        "dev.ryoku.ryoport",
         "dev.ryoku.Ryomarket",
-        "org.gnome.Calls",
+        "rustdesk",
         "discord",
+        "com.discord.libdiscord",
+        "ryomanager",
+        "steam",
+        "chrome-mhjpomocnjdkdgnfpnpgknjpecdjigic-Default",
+        "valen",
+        "shiru",
+        "org.gnome.Calls",
         "THE FINALS"
     ]
 }

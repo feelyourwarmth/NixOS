@@ -43,8 +43,8 @@ layout {
     focus-ring {
         on
         width 2
-        active-color "#cacaca"
-        inactive-color "#131313"
+        active-color "#d4c9b8"
+        inactive-color "#141312"
         urgent-color "#9b0000"
     }
     shadow {
@@ -71,7 +71,7 @@ animations {
 }
 
 cursor {
-    xcursor-theme "Bibata-Material-Ryoku-ryoku-alt"
+    xcursor-theme "Bibata-Material-Ryoku"
     xcursor-size 20
 }
 

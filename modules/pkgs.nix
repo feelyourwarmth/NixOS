@@ -65,6 +65,7 @@
 
     # VM
     quickemu
+    (qemu.override { smbdSupport = true; })
     spice-gtk
     xorriso
     socat

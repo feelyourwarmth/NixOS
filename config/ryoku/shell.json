@@ -3889,7 +3889,7 @@
     "barAnim": 0,
     "barAutoHide": false,
     "barBorderEnabled": false,
-    "barColor": "accent",
+    "barColor": "color02",
     "barCornerRadius": 10,
     "barFrostEnabled": true,
     "barGapBottom": 0,

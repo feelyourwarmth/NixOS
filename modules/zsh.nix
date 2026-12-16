@@ -24,12 +24,17 @@
 
         ryoku-fastfetch() {
           clear
-          command ryoku-fastfetch "$@"
+          command fastfetch "$@"
         }
 
-        if (( $+commands[ryoku-fastfetch] )); then
+        if (( $+commands[fastfetch] )); then
           ryoku-fastfetch
         fi
+
+        ncd() {
+          sudo -v
+          sudo ncdu /
+        }
 
         rebuild() {
           sudo -v
