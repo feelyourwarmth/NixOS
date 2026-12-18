@@ -38,5 +38,9 @@ in
       builtins.toJSON {
         Path = "${pkgs.widevine-cdm}/share/google/chrome/WidevineCdm";
       };
+    # Helium rewrites this file when it updates its own Widevine component.
+    # Without force, Home Manager tries to back it up again on the next
+    # activation and fails once the .backup name already exists.
+    xdg.configFile."net.imput.helium/WidevineCdm/latest-component-updated-widevine-cdm".force = true;
   };
 }

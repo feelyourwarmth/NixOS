@@ -16,6 +16,7 @@
       ./modules/zsh.nix
       ./modules/nixcord.nix
       ./modules/helium.nix
+      ./modules/tailscale.nix
     ];
 
   # Use the systemd-boot EFI boot loader.

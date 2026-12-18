@@ -11,7 +11,7 @@
     "boost": true,
     "volumeStep": 5
   },
-  "barStyle": "qsbar",
+  "barStyle": "valentines",
   "bars": {
     "bottom_bar": {
       "center_widgets": [],
@@ -142,15 +142,15 @@
   "designs": {
     "cheatsheet": "ryoku",
     "clipboard": "ryoku",
-    "lockscreen": "minflair-lockscreen",
+    "lockscreen": "valentines-lock",
     "notification": "ryoku",
     "osd": "ryoku",
     "overview": "ryoku",
-    "polkit": "ryoku",
-    "powerMenu": "ryoku",
-    "recording": "ryoku",
+    "polkit": "valentines-polkit",
+    "powerMenu": "valentines-power",
+    "recording": "valentines-recording",
     "sidebar": "ryoku",
-    "wallpaperPicker": "ryoku"
+    "wallpaperPicker": "valentines-wallpapers"
   },
   "displays": {
     "bar": {
@@ -3798,7 +3798,7 @@
       "showTouches": false,
       "stayAwake": true,
       "turnScreenOff": false,
-      "useWireless": false,
+      "useWireless": true,
       "videoBitRate": "8M",
       "wirelessIp": "",
       "wirelessPort": 5555

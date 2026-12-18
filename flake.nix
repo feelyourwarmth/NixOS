@@ -6,7 +6,7 @@
     #};
     
     ryoku = {
-      url = "github:Ryoku-dev/Ryoku-on-NixOS/unstable-dev";
+      url = "github:Ryoku-dev/Ryoku-on-NixOS/main";
     };
 
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
@@ -42,8 +42,6 @@
       };
 
       modules = [
-      #{ programs.ryoku.hyperionNiriOnly.enable = true; } # ryoku-v2-host-slim
-
       { programs.ryoku.hyperionPackages.enable = true; } # ryoku-v2-host-override
 
         ryoku.nixosModules.default

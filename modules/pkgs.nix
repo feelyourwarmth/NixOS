@@ -6,8 +6,6 @@
     neovim
     zed-editor
     python314Packages.pip
-
-    inputs.valen.packages.${pkgs.stdenv.hostPlatform.system}.default
     
     # CLI
     curl
@@ -18,6 +16,8 @@
     nh
 
     # AI
+    opencode
+    pi-coding-agent
     codex
     bubblewrap
 
@@ -35,6 +35,8 @@
     telegram-desktop
     pavucontrol
     shiru
+    inputs.valen.packages.${pkgs.stdenv.hostPlatform.system}.default # Valen
+    luciole
 
     # PACKAGES
     nil
@@ -61,7 +63,7 @@
     slurp
     python3
     coreutils
-    inputs.niri-float-sticky.packages.${pkgs.stdenv.hostPlatform.system}.default
+    inputs.niri-float-sticky.packages.${pkgs.stdenv.hostPlatform.system}.default # Niri float sticky
 
     # VM
     quickemu
