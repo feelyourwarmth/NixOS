@@ -45,14 +45,14 @@
     "bloom": 0.51,
     "color": "",
     "color2": "#FFC362",
-    "enabled": false,
+    "enabled": true,
     "extras": [
     ],
     "fps": 30,
     "gain": 1,
     "gradient": false,
     "grow": "center",
-    "h": 0.09,
+    "h": 0.0452084706183148,
     "idleWave": false,
     "instanceId": "viz-1",
     "mirror": false,
@@ -67,7 +67,7 @@
     "thickness": 0.72,
     "tiltX": -0.23,
     "tiltY": -0.23,
-    "w": 0.2,
-    "x": 0.4,
-    "y": 0.8592592592592593
+    "w": 0.10046326804069956,
+    "x": 0.021354166666666667,
+    "y": 0.8888888888888888
 }

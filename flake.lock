@@ -42,11 +42,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797138132,
-        "narHash": "sha256-Pxvay1c8AFqkWxksNkV3MF1vt8HlNSbP+hqBeVnub4U=",
+        "lastModified": 1797631142,
+        "narHash": "sha256-c9rrvbLgGgexQwot/5DPVymKy+qTZk0YuGo+g38OV9I=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "e07373d2912055ee814b53067971ab098ac153d6",
+        "rev": "6249d08823f93dc35cb6fdfaeab58acce9de216a",
         "type": "github"
       },
       "original": {
@@ -270,11 +270,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1797323320,
-        "narHash": "sha256-8qJqPrX1h8g39GrcanZT6fGuDvFNPUciTb8TzhPVaFg=",
+        "lastModified": 1797650280,
+        "narHash": "sha256-dXnExWu7OuJTD48w9ccYjLa3tHKzK/Wjyw8JtQy3k/s=",
         "owner": "4evy",
         "repo": "nixcord",
-        "rev": "30e741a8dd6d9ea918a99f66389b17612e134145",
+        "rev": "028f2d1f7c5d9fbab1caca26945fba78e6ee680a",
         "type": "github"
       },
       "original": {
@@ -340,11 +340,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1796840808,
-        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "github"
       },
       "original": {
@@ -424,11 +424,11 @@
         "umbrielRyokuSrc": "umbrielRyokuSrc"
       },
       "locked": {
-        "lastModified": 1797540567,
-        "narHash": "sha256-YyReYFkkFL180FLk5wWDNWwGjNzebzjCeHL9R6JdKoU=",
+        "lastModified": 1797639079,
+        "narHash": "sha256-5/4KQAXI1nkq4vyMSJs+EM8pqbih+q8qxkkvO7YKOC4=",
         "owner": "Ryoku-dev",
         "repo": "Ryoku-on-NixOS",
-        "rev": "463d2da17cbec30b385c08546343af05f91f07ba",
+        "rev": "77e9a3ff543cd9c9243bebbf53d0c6a7346ee941",
         "type": "github"
       },
       "original": {
@@ -554,11 +554,11 @@
     "ryostoreUnified": {
       "flake": false,
       "locked": {
-        "lastModified": 1797484101,
-        "narHash": "sha256-I68tUp2SmdcOrzCSkYjkJnNhwHmdDroeHa5cP9m0ytk=",
+        "lastModified": 1797638180,
+        "narHash": "sha256-IvqLvOgcvxw2ZZr7jXWvoPL3a0Rd8KRYCK1OJMS9tYg=",
         "ref": "unstable-dev",
-        "rev": "c38cf19643dee633f3fa79da5f5f9c598c6645b0",
-        "revCount": 146,
+        "rev": "09ee54615571c451a1877d4022ae2bc2ad9b1c07",
+        "revCount": 158,
         "type": "git",
         "url": "https://github.com/Ryoku-dev/ryostore-app.git"
       },
@@ -644,11 +644,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796244068,
-        "narHash": "sha256-2N94yavj6+5TVdWC0xEOMK4YtWlv+id0MZJ64HpPUmw=",
+        "lastModified": 1797531931,
+        "narHash": "sha256-vZYzcPN//40cMKd78L3z2M8gEulTFQ2FuNCUHG0Quh8=",
         "owner": "AceSLS",
         "repo": "SLSsteam",
-        "rev": "78f41c200d3d96fa3062a71e970bb104b2ccc08c",
+        "rev": "dc1da3b3c252146ebec2db036516dd6aa7e287d1",
         "type": "github"
       },
       "original": {
@@ -740,11 +740,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797185244,
-        "narHash": "sha256-jbqzxgJe9bA1U7obUgpax6roBylTPJZkQZB7jsLK+rQ=",
+        "lastModified": 1797630119,
+        "narHash": "sha256-TGDmBpcZFIXedeopvolZRVHdJ49ig/HB3IIqCKCJh9Q=",
         "owner": "dodo986",
         "repo": "valen",
-        "rev": "496c8695ebe82ec78132205cbccd60b1d3c25e7b",
+        "rev": "5ece935592a077b4a59b7ea49991f7c37fafff88",
         "type": "github"
       },
       "original": {

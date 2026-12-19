@@ -1,7 +1,7 @@
 { pkgs, ... }:
 
 let
-  version = "0.23.1.1";
+  version = "0.23.4.1";
 
   helium = pkgs.appimageTools.wrapType2 {
     pname = "helium";
@@ -9,7 +9,7 @@ let
 
     src = pkgs.fetchurl {
       url = "https://github.com/imputnet/helium-linux/releases/download/${version}/helium-${version}-x86_64.AppImage";
-      sha256 = "c278b105f170841402546022cd4c135d7cb17ec6df2e12bda2570771fc0cb0b6";
+      sha256 = "e99477eafdd4e6979c5cdc69651cca6a90468bd87b83c3e078a3ba295a03699b";
     };
   };
 in

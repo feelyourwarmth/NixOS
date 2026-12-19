@@ -7,13 +7,15 @@
     enable = true;
     user = "feel";
     discord = {
-      equicord.enable = true;
-      krisp.enable = true;
-      openASAR.enable = false;
-
       phoenix = {
         enable = true;
-        sunbird.enable = true;
+        clientMod = "sunbird";
+      };
+      electron = {
+        enable = true;
+        clientMod = "equicord";
+        krisp.enable = true;
+        openASAR.enable = false;
       };
     };
   };
